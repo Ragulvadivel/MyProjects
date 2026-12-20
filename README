@@ -1,0 +1,35 @@
+# Hi, I'm Ragul V 👋
+
+### .NET Developer | 4+ Years of Experience
+
+I'm a .NET Developer experienced in building and maintaining enterprise web applications using C#, ASP.NET MVC, ASP.NET Core, and Web API.
+
+## 💻 Technical Skills
+
+- **Languages:** C#
+- **Frameworks:** ASP.NET MVC, ASP.NET Core, .NET 8
+- **Backend:** REST API, Entity Framework Core, Dapper, LINQ, ADO.NET
+- **Databases:** SQL Server, MariaDB, MySQL
+- **Frontend:** HTML, CSS, JavaScript, jQuery, Bootstrap
+- **UI & Reporting:** Kendo UI, Telerik Reporting
+- **Tools:** Visual Studio, Git, GitHub, Swagger
+
+## 🚀 Featured Projects
+
+### 1. HSE Management System
+An ASP.NET Core MVC application demonstrating Audit, Incident Management, Work Permit, and Inspection workflows.
+
+### 2. Employee Management REST API
+A .NET 8 Web API demonstrating CRUD operations, Entity Framework Core, authentication, and database integration.
+
+### 3. SQL Reporting & Optimization
+A collection of SQL queries, stored procedures, reporting APIs, and database optimization examples.
+
+## 🎯 Career Focus
+
+- Building scalable .NET applications
+- Designing RESTful APIs
+- Writing efficient SQL queries
+- Improving application performance
+- Continuously learning modern .NET technologies
+
